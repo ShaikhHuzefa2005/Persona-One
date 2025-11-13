@@ -1,13 +1,7 @@
-# Persona-One
-Daily Advice Page : |
-
 <div align="center">
-
-# My Awesome Project  
-A clean and simple landing page built with HTML & CSS.
-
+# Persona-One  
+A clean and simple landing page built with HTML & CSS. That allows one to view daily motivational thoughts. ( ؕؔʘ̥̥̥̥ ه ؔؕʘ̥̥̥̥ )?
 </div>
-
 
 ## 🛠️ Languages Used
 
