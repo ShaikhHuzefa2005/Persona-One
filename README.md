@@ -1,7 +1,7 @@
 <div align="center">
   
 # Persona-One  
-A clean and simple landing page built with HTML & CSS. That allows one to view daily motivational thoughts. ( ؕؔʘ̥̥̥̥ ه ؔؕʘ̥̥̥̥ )?
+A simple landing page built with HTML & CSS. That allows one to view daily motivational thoughts. ( ؕؔʘ̥̥̥̥ ه ؔؕʘ̥̥̥̥ )?
 
 </div>
 
